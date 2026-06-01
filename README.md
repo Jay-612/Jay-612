@@ -14,16 +14,13 @@ I am a Computer Engineering student focused on full-stack software development, 
 
 ### 🚀 Featured Engineering Projects
 
-#### 📈 [StockRiskTracker](https://github.com/YOUR_USERNAME/StockRiskTracker)
+#### 📈 [StockRiskTracker](https://github.com/YOUR/Jay-612/StockRiskTracker)
 - **Stack:** Python, Django
 - Engineered a full-stack financial application to analyze market volatility and index dynamic risk metrics. Focus centered on processing server-side data arrays cleanly.
 
-#### 🎮 [Esports Scrimmage Manager](https://github.com/YOUR_USERNAME/Esports-Scrimmage-Manager)
+#### 🎮 [Esports Scrimmage Manager](https://github.com/Jay-612/Esports-Scrimmage-Manager)
 - **Stack:** Java, Spring Boot, Hibernate
 - Developed an enterprise-level backend system to manage competitive team registrations and high-frequency matchmaking data logic. Implemented strict database constraints and entity mappings.
-
-#### 📅 [Eventify](https://github.com/YOUR_USERNAME/Eventify)
-- Authored structured Software Requirements Specifications (SRS) documents mapping out modular component architectures for event management software.
 
 ---
 
@@ -36,5 +33,5 @@ I am a Computer Engineering student focused on full-stack software development, 
 
 ### 📬 Let's Connect
 
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_URL](https://linkedin.com/in/YOUR_LINKEDIN_URL)
-- **Email:** [Your Professional Email Address]
+- **LinkedIn:** [linkedin.com/in/jaypatel-p](https://linkedin.com/in/jaypatel-p)
+- **Email:** jayp29630@gmail.com
