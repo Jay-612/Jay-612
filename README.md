@@ -14,11 +14,11 @@ I am a Computer Engineering student focused on full-stack software development, 
 
 ### 🚀 Featured Engineering Projects
 
-#### 📈 [StockRiskTracker](https://github.com/YOUR/Jay-612/StockRiskTracker)
+#### 📈 [StockRiskTracker](https://github.com/Tanish428/StockRiskTracker)
 - **Stack:** Python, Django
 - Engineered a full-stack financial application to analyze market volatility and index dynamic risk metrics. Focus centered on processing server-side data arrays cleanly.
 
-#### 🎮 [Esports Scrimmage Manager](https://github.com/Jay-612/Esports-Scrimmage-Manager)
+#### 🎮 [Esports Scrimmage Manager](https://github.com/Jay-612/Esports_Manager)
 - **Stack:** Java, Spring Boot, Hibernate
 - Developed an enterprise-level backend system to manage competitive team registrations and high-frequency matchmaking data logic. Implemented strict database constraints and entity mappings.
 
