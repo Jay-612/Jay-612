@@ -24,13 +24,6 @@ I am a Computer Engineering student focused on full-stack software development, 
 
 ---
 
-### 📊 My GitHub Status
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true)
-
----
-
 ### 📬 Let's Connect
 
 - **LinkedIn:** [linkedin.com/in/jaypatel-p](https://linkedin.com/in/jaypatel-p)
